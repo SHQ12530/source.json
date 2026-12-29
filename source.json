@@ -1,0 +1,13 @@
+{
+  "name": "Mes Homebrews",
+  "packages": [
+    {
+      "id": "HBTEST001",
+      "name": "Homebrew Test",
+      "version": "1.0.0",
+      "author": "SHQ12530",
+      "description": "Entrée de test pour vérifier la lecture du catalogue.",
+      "url": "https://exemple.org/homebrew-test.pkg"
+    }
+  ]
+}
