@@ -1,14 +1,12 @@
 {
   "DATA": {
-    "url": "https://pulse.mocha.my/1sZS6PrecGETUHB89h9Xa/[SPSX]-Goat.Simulator.The.Bundle-CUSA06712-EUR-Game-(5.05%2B)-PS4.pkg?verify=1798582829-Ex3eNQFn_VfTLmwvoAXA6Mge2uG63Iss3bysCRU1oPA": {
+    "https://pulse.mocha.my/1sZS6PrecGETUHB89h9Xa/[SPSX]-Goat.Simulator.The.Bundle-CUSA06712-EUR-Game-(5.05%2B)-PS4.pkg?verify=1798582829-Ex3eNQFn_VfTLmwvoAXA6Mge2uG63Iss3bysCRU1oPA": {
       "title_id": "CUSA06712",
       "name": "Goat Simulator",
       "version": "01.01",
       "size": 1052770304,
       "min_fw": "5.05",
-      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSifzN55JXF8SVwjbr4obOhEW2hrcs2T5pxBz-1O5WWjg&s=10",
-      "author": "Coffe Stain Studios",
-      "downloads": "55M"
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSifzN55JXF8SVwjbr4obOhEW2hrcs2T5pxBz-1O5WWjg&s=10"
     }
   }
 }
