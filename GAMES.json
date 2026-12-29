@@ -1,0 +1,20 @@
+{
+  "DATA": {
+    "LIEN_APP_1": {
+      "title_id": "ABCD12345",
+      "name": "App 1",
+      "version": "01.00",
+      "region": "USA",
+      "size": 12345678,
+      "min_fw": "5.05"
+    },
+    "LIEN_APP_2": {
+      "title_id": "ABCD12346",
+      "name": "App 2",
+      "version": "01.00",
+      "region": "USA",
+      "size": 12345678,
+      "min_fw": "5.05"
+    }
+  }
+}
