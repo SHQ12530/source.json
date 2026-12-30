@@ -72,6 +72,14 @@
       "min_fw": "10.70",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz7jIibCVJa_LHuj0NDRBCxdtwbujwWhez-x8yoDqK6Q&s"
     },
+    "https://download.akirabox.com/uploads/users/1k0embVVmVb4/cos9i93zRE2rpO5Vtde-UP1004-CUSA03041_00-A0100-V0100%5B%20High-Speed%20%5D-%5BDLPSGAME.COM%5D.pkg?access=1798729227010.4mnD_kqhNv3VxHmbHX6i_kqSp12iDZlxNTFIXLKBAAQ": {
+      "title_id": "CUSA03041",
+      "name": "Red Dead Redemption II",
+      "version": "01.01",
+      "size": 85287313080,
+      "min_fw": "6.00",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1Ct_KgWbkytmhseAZywDUo6tvcPzHTNGS4w9kJ-Jrtg&s"
+    },
     "https://download.akirabox.com/uploads/users/1k0embVVmVb4/coGtROLKckcMLTPpAde-EP1004-CUSA00411_00-A0100-V0105-%5BDLPSGAME.COM%5D.pkg?access=1798727767901.yHKw6k5PbuCyLJ6osw9LKt6dSzMvNi10_d-mOLEE-uA": {
       "title_id": "CUSA00411",
       "name": "Grand Theft Auto V",
@@ -79,15 +87,6 @@
       "size": 44775034060,
       "min_fw": "13.02",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX7k6er06IbymVn_-C8n12QZrc4IvuOdBQOH8gaPp4Sg&s"
-    },
-    "https://download.akirabox.com/uploads/users/1k0embVVmVb4/cos9i93zRE2rpO5Vtde-UP1004-CUSA03041_00-A0100-V0100%5B%20High-Speed%20%5D-%5BDLPSGAME.COM%5D.pkg?access=1798729227010.4mnD_kqhNv3VxHmbHX6i_kqSp12iDZlxNTFIXLKBAAQ": {
-      "title_id": "CUSA03041",
-      "name": "Red Dead Redemption 2",
-      "version": "01.01",
-      "size": 85287313080,
-      "min_fw": "6.00",
-      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1Ct_KgWbkytmhseAZywDUo6tvcPzHTNGS4w9kJ-Jrtg&s"
-      
     }
   }
 }
