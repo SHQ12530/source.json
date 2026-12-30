@@ -1,0 +1,24 @@
+{
+  "DATA": {
+    "LIEN_DIRECT_DU_PKG_1": {
+      "title_id": "ABCD12345",
+      "name": "Homebrew 1",
+      "version": "01.00",
+      "region": "EUR",
+      "size": 12345678,
+      "min_fw": "5.05",
+      "release": "2026-12-30",
+      "cover_url": "LIEN_IMAGE_1"
+    },
+    "LIEN_DIRECT_DU_PKG_2": {
+      "title_id": "ABCD12346",
+      "name": "Homebrew 2",
+      "version": "01.00",
+      "region": "EUR",
+      "size": 12345678,
+      "min_fw": "5.05",
+      "release": "2026-12-30",
+      "cover_url": "LIEN_IMAGE_2"
+    }
+  }
+}
