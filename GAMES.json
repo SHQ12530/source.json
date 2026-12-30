@@ -8,14 +8,6 @@
       "min_fw": "5.05",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSifzN55JXF8SVwjbr4obOhEW2hrcs2T5pxBz-1O5WWjg&s=10"
     },
-    "https://pulse.mocha.my/ChFKZOQMPR9kHwGHoq7Wa/[SuperPSX.com]-Mortal.Kombat.XL-CUSA03589-USA-Game-PS4.pkg?verify=1798630243-4GV1Nc6dbyEQ1-an6X16jQYoKQ-lG8GXsD8M_7HZ-78": {
-      "title_id": "CUSA03589",
-      "name": "Mortal Kombat X",
-      "version": "01.02",
-      "size": 1073741824,
-      "min_fw": "3.11",
-      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjAs-KfQIhw3cXt1ra3XNoIObAQXEi_gaw92LwLPGqlA&s"
-    },
     "https://pulse.mocha.my/0BSsbv0LAZXrV8daZQy2X/[SuperPSX.com]-Mortal.Kombat.XL-CUSA03589-USA-Update-v1.06-PS4.pkg?verify=1798631278-Wn4gRaPQc2pDmhVPSXX2T9monu3pkO37nsKeguXpz4I": {
       "title_id": "CUSA03589",
       "name": "Mortal Kombat X : UPDATE v1.06",
@@ -23,7 +15,6 @@
       "size": 1073741824,
       "min_fw": "8.00",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjAs-KfQIhw3cXt1ra3XNoIObAQXEi_gaw92LwLPGqlA&s"
-    },
     
     }
   }
