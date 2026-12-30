@@ -8,14 +8,46 @@
       "min_fw": "5.05",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSifzN55JXF8SVwjbr4obOhEW2hrcs2T5pxBz-1O5WWjg&s=10"
     },
-    "https://pulse.mocha.my/0BSsbv0LAZXrV8daZQy2X/[SuperPSX.com]-Mortal.Kombat.XL-CUSA03589-USA-Update-v1.06-PS4.pkg?verify=1798631278-Wn4gRaPQc2pDmhVPSXX2T9monu3pkO37nsKeguXpz4I": {
+    "https://pulse.mocha.my/ChFKZOQMPR9kHwGHoq7Wa/[SuperPSX.com]-Mortal.Kombat.XL-CUSA03589-USA-Game-PS4.pkg?verify=1798630243-4GV1Nc6dbyEQ1-an6X16jQYoKQ-lG8GXsD8M_7HZ-78": {
       "title_id": "CUSA03589",
-      "name": "Mortal Kombat X : UPDATE v1.06",
-      "version": "1.06",
+      "name": "Mortal Kombat X",
+      "version": "01.02",
       "size": 1073741824,
-      "min_fw": "8.00",
+      "min_fw": "3.11",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjAs-KfQIhw3cXt1ra3XNoIObAQXEi_gaw92LwLPGqlA&s"
+    },
+    "https://edge01.fetchio.cc/f/j974CvvJb3EFHa_LkHxUOdqg9cltPioZ1XaNcnrwKcdHPye7wX0w7hD_Ko0Y2z77-lSIW5n0w2SygpXbsYvnGX0gfznaZP5sgLoVK6MGje1vFIpC5H998hYNrsgMI6gSxyb4qadnc2wyNrMBqE-XzVY09j-Wa2xlsmsvUKkibBuQvQv5HT6XX5OsD515n0aXPiw3dKQHTPP2p5vhDlkFMboQTP0MeuEzIYTBW3Bu3cSmjR0KpucVePLxijqgbgf1xEQxbu4_teLebfoD2_ju40DoPJPf_zIZVCfJ5H9CGfaFJOpuJQLUfcb8VQc2EK5E874t51viu_LiWOs8t4RIYKMl12dM02jOUOz6OZfUFL9EM1yM22zp6umPphI7drK_FP9eV-_p1ZilN0jZDvyHKOswg5OPoocP3ODTd1xoR_RvTkjFIa89C-FEVAIpVtRxTjd8Dfr43juDlhziE8LTWc94acERJO3JQ_e8uH__3PAbvXniTionCa_guA2ROTKJK98jNtjiwLhVAlw9n1WEGTXB1Fvm8nBGRBlvl2iy-EoIlF9el6s20YnWm29kW7r1KlLy2ubyeM3wxopfofc0rnxoqG_PtUcYHe8OxriU0iY8eTAy8uH7t1gBW_2_8c_QSj4GJka3K_amBGBPs9qyH44HACAdwNkJFHrcQmVVEjX1ozmB1vj2oASqVacJV35H?sig=ZNr_wZOYdDZKrxYzAJzooI39fgEi9LQMRHUVH4Tc96w&v=2&sp=0&cn=0&ex=1798747615&im=all&sig2=mlL1A9ui7-Hs7A69pP9DY7YUiunzzRMIRGztdAmaJMM": {
+      "title_id": "CUSA11379",
+      "name": "Mortal Kombat 11",
+      "version": "1.00",
+      "size": 1073741824,
+      "min_fw": "6.72",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT6M20qyRjDdANaPmhtLI5t3dlvfTtN75p2Ea17mMc3A&s"
+    },
+    "https://eeur1.akirabox.com/uploads/users/Q2WVGrBgGkx7/coTRcZ174WGhhSY36de-%5BSPSX%5D-JoJos.Bizarre.Adventure.ASBR-CUSA28972-EUR-Game-%289.00%2B%29-PS4.pkg?access=1798719216876.Ja9ggtBnRrLofCGlUCpbAVJwQSkX_LWhIqPdpqVhWHw":{
+      "name": "JoJos Bizarre Adventure AllStar Battle R",
+      "version": "01.10",
+      "size": 1073741824
+      "min_fw": "9.60",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA04qBSTCXyJ1a4GRsOEga8Rpm6yMKjfm7tuJ4q5T-JA&s=10"
+    },
+    "https://pulse.mocha.my/qyXSaUyTRxxmpGqDWlEaX/[SPSX]-JoJos.Bizarre.Adventure.Eyes.of.Heaven-CUSA04909-EUR-GAME-v1.00-5.05%2B.pkg?verify=1798633360-gSdbwfv9dtAXvGQtN_GddUoohutGLDR3NQWhoJYg50Y": {
+      "title_id": "CUSA04909",
+      "name": "JoJos Bizarre Adventure Eyes of Heaven",
+      "version": "01.06",
+      "size": 1073741824,
+      "min_fw": "12.02"
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcZiuhBLkiZvcEg6-emD5wEy3ihGIFgFsRDszvWjldDg&s=10"
+    },
+    "https://patrins-ingest.219ea6d46709e3cc04e72ffa62d6beec.r2.cloudflarestorage.com/in/c5360796749eadb9a9873595?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=424089235d536af5a178343f840d79d1%2F20261230%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261230T123014Z&X-Amz-Expires=43200&X-Amz-Signature=d74b989d35419b52fb4a05527871325416623d36baeb510ff9a16ed50dd2fe9c&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BSPSX%5D-God.of.War.Sons.of.Sparta-CUSA57767-USA-GAME-v1.00-7.00%2B.pkg%22%3B%20filename%2A%3DUTF-8%27%27%255BSPSX%255D-God.of.War.Sons.of.Sparta-CUSA57767-USA-GAME-v1.00-7.00%252B.pkg&response-content-type=application%2Foctet-stream&x-amz-checksum-mode=ENABLED&x-id=GetObject": {
+      "title_id": "CUSA57767",
+      "name": "God of War Sons of Sparta",
+      "version": "01.00",
+      "size": 1073741824,
+      "min_fw": "7.00",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5fzzhQNOlXSup4Jj4kkFieaidy2FbHrb6EeZAFfEZxg&s=10"
     
     }
   }
 }
+
