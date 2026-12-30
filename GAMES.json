@@ -8,11 +8,19 @@
       "min_fw": "5.05",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSifzN55JXF8SVwjbr4obOhEW2hrcs2T5pxBz-1O5WWjg&s=10"
     },
+    "https://download.akirabox.com/uploads/users/1k0embVVmVb4/cowTONUyxodIGR1eude-Base_v1.00_12.00_CUSA46679-%5BDLPSGAME.COM%5D.pkg?access=1798737913129.66VxCxLLavNhtxTIZTwxqkr5H9dC-BPCBNioJiEmrxg": {
+      "title_id": "CUSA46679",
+      "name": "Goat Simulator 3",
+      "version": "01.00",
+      "size": 6335076762,
+      "min_fw": "12.00",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfJ1NrJ9Z_5p2Dtbqu3CxI2b7YrPtX6vA0gOSDM-R9Mw&s"
+    },
     "https://pulse.mocha.my/ChFKZOQMPR9kHwGHoq7Wa/[SuperPSX.com]-Mortal.Kombat.XL-CUSA03589-USA-Game-PS4.pkg?verify=1798630243-4GV1Nc6dbyEQ1-an6X16jQYoKQ-lG8GXsD8M_7HZ-78": {
       "title_id": "CUSA03589",
       "name": "Mortal Kombat X",
       "version": "01.02",
-      "size": 1073741824,
+      "size": 40265318400,
       "min_fw": "3.11",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjAs-KfQIhw3cXt1ra3XNoIObAQXEi_gaw92LwLPGqlA&s"
     },
@@ -20,7 +28,7 @@
       "title_id": "CUSA11379",
       "name": "Mortal Kombat 11",
       "version": "1.00",
-      "size": 1073741824,
+      "size": 39835821670,
       "min_fw": "6.72",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT6M20qyRjDdANaPmhtLI5t3dlvfTtN75p2Ea17mMc3A&s"
     },
@@ -28,7 +36,7 @@
       "title_id": "CUSA28972",
       "name": "JoJos Bizarre Adventure AllStar Battle R",
       "version": "01.10",
-      "size": 1073741824,
+      "size": 5261334937,
       "min_fw": "9.60",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA04qBSTCXyJ1a4GRsOEga8Rpm6yMKjfm7tuJ4q5T-JA&s=10"
     },
@@ -36,7 +44,7 @@
       "title_id": "CUSA04909",
       "name": "JoJos Bizarre Adventure Eyes of Heaven",
       "version": "01.06",
-      "size": 1073741824,
+      "size": 5261334937,
       "min_fw": "12.02",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcZiuhBLkiZvcEg6-emD5wEy3ihGIFgFsRDszvWjldDg&s=10"
     },
@@ -44,9 +52,17 @@
       "title_id": "CUSA57767",
       "name": "God of War Sons of Sparta",
       "version": "01.00",
-      "size": 1073741824,
+      "size": 5583457485,
       "min_fw": "7.00",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5fzzhQNOlXSup4Jj4kkFieaidy2FbHrb6EeZAFfEZxg&s=10"
+    },
+    "https://patrins-ingest.219ea6d46709e3cc04e72ffa62d6beec.r2.cloudflarestorage.com/in/2e74ebdecb85a94fb7baf2c6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=424089235d536af5a178343f840d79d1%2F20261230%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261230T170138Z&X-Amz-Expires=43200&X-Amz-Signature=a7a54e76d81cbca854f0b50d1c49afd35ffb824ac3fb23ae1a03769de7d46ce1&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BSPSX%5D-God.of.War.III.Remastered-CUSA01623-USA-GAME-v1.00-5.05%2B.pkg%22%3B%20filename%2A%3DUTF-8%27%27%255BSPSX%255D-God.of.War.III.Remastered-CUSA01623-USA-GAME-v1.00-5.05%252B.pkg&response-content-type=application%2Foctet-stream&x-amz-checksum-mode=ENABLED&x-id=GetObject": {
+      "title_id": "CUSA01623",
+      "name": "God of War® III Remastered",
+      "version": "01.00",
+      "size": 39492223852,
+      "min_fw": "5.05",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiF74FPlZK1PBWyDIp9pZfzlrwWO7LJC8wlbWc0Xl3CA&s=10"
     },
     "https://download.akirabox.com/uploads/users/1k0embVVmVb4/coAKZgYIy80vtY3rbde-UP1004-CUSA36842_00-A0100-V0100%5BHigh-Speed%5D-%5BDLPSGAME.COM%5D.pkg?access=1798726407449.W9lGLlbpEY57byTo7o0AWuqo8xolzZU5GcDbFokPITk": {
       "title_id": "CUSA36842",
