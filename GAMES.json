@@ -47,7 +47,22 @@
       "size": 1073741824,
       "min_fw": "7.00",
       "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5fzzhQNOlXSup4Jj4kkFieaidy2FbHrb6EeZAFfEZxg&s=10"
-    
+    },
+    "https://download.akirabox.com/uploads/users/1k0embVVmVb4/corfsRx0SuvW2Bn85de-EP9000-CUSA01716_00-0000GODOFWAR3PS4-A0100-V0101-%5BDLPSGAME.COM%5D.pkg?access=1798725441434.VdVGoMPDT-4ILmKh1Ge3J_9nBETXQXJYMwkZ8yTUQNw": {
+      "title_id": "CUSA01716",
+      "name": "God of War III Remastered",
+      "version": "01.01",
+      "size": 16646144,
+      "min_fw": "2.51"
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiF74FPlZK1PBWyDIp9pZfzlrwWO7LJC8wlbWc0Xl3CA&s=10"
+    },
+    "https://download.akirabox.com/uploads/users/1k0embVVmVb4/coAKZgYIy80vtY3rbde-UP1004-CUSA36842_00-A0100-V0100%5BHigh-Speed%5D-%5BDLPSGAME.COM%5D.pkg?access=1798726407449.W9lGLlbpEY57byTo7o0AWuqo8xolzZU5GcDbFokPITk": {
+      "title_id": "CUSA36842",
+      "name": "Red Dead Redemption",
+      "version": "01.01",
+      "size": "1073741824",
+      "min_fw": "10.70",
+      
     }
   }
 }
